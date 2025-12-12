@@ -1,0 +1,75 @@
+{
+	"info": {
+		"_postman_id": "0a6d5996-3907-4ec7-b8ac-a154ec0e2dc3",
+		"name": "Customer_API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50773772",
+		"_collection_link": "https://dynien2306-913550.postman.co/workspace/T%E1%BB%9B-L%C3%A0-Ni%C3%AAn's-Workspace~593b16e9-7699-4abb-853c-d94144756ef9/collection/50773772-0a6d5996-3907-4ec7-b8ac-a154ec0e2dc3?action=share&source=collection_link&creator=50773772"
+	},
+	"item": [
+		{
+			"name": "01. GET All (Paging & Sort)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "02. GET by ID",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "03. Search by Keyword",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "04. Filter by Status",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "05. POST Create Customer",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "06. PUT Update Customer",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "07. PATCH Partial Update",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "08. DELETE Customer",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
